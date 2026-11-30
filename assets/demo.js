@@ -5,7 +5,7 @@ const DIM = { indL: ['f:drl-screenRight', 'r:tail-screenLeft'], indR: ['f:drl-sc
 // drl / tail : feux de jour / feux arrière à la couleur du thème ; interior : habitacle coloré.
 const THEMES = {
   halloween: { drl: true, tail: true, label: '🎃 Édition Halloween' },
-  noel: { drl: true, label: '🎄 Édition Noël' },
+  noel: { label: '🎄 Édition Noël' },                    // couleurs et décor dessiné (site/_noel.py), feux de leur vraie couleur
   'octobre-rose': { drl: true, tail: true, interior: true, label: '🎗️ Édition Octobre rose' },
   paques: { drl: true, tail: true, label: '🐣 Édition Pâques' },
   'nouvel-an': { drl: true, tail: true, label: '🎆 Édition Nouvel An' },

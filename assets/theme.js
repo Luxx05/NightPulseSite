@@ -20,4 +20,11 @@ document.documentElement.classList.add('c360');   // voiture 360° : photos cach
       for (var i = 0; i < T[k].length; i++) if (T[k][i][0] === m && j >= T[k][i][1] && j <= T[k][i][2]) t = k;
   }
   if (t) document.documentElement.setAttribute('data-theme', t);
+  if (t === 'noel') {
+    var n = new Date();
+    if (n.getMonth() === 11 && n.getDate() <= 23) {
+      document.documentElement.style.setProperty('--avent', (n.getDate() / 24 * 100).toFixed(3) + '%');
+      document.documentElement.style.setProperty('--noel-salut', '"NOËL DANS ' + (25 - n.getDate()) + ' JOURS"');
+    }
+  }
 })();

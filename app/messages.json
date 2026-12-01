@@ -1,6 +1,44 @@
 {
   "coupees" : [],
-  "messages" : [],
+  "messages" : [
+    {
+      "bouton" : {
+        "ouvre" : "tiktok",
+        "titre" : {
+          "de" : "Start verfolgen",
+          "en" : "Follow the launch",
+          "es" : "Seguir el lanzamiento",
+          "fr" : "Suivre la sortie"
+        }
+      },
+      "debut" : "2026-12-01",
+      "etiquette" : {
+        "de" : "Demnächst",
+        "en" : "Coming soon",
+        "es" : "Muy pronto",
+        "fr" : "Bientôt"
+      },
+      "fin" : "2026-12-31",
+      "id" : "retard-apple-2026-12",
+      "pour" : {
+        "buildMax" : 22,
+        "canal" : "appStore"
+      },
+      "sorte" : "nouveaute",
+      "texte" : {
+        "de" : "Das Update mit den BimmerPulse Pro Abos wird gerade von Apple geprüft. Es kommt in Kürze als normales Update. Bis dahin kannst du alles im Demomodus entdecken.",
+        "en" : "The update with BimmerPulse Pro subscriptions is being reviewed by Apple. It's coming soon as a regular update. In the meantime, explore everything with Demo mode.",
+        "es" : "La actualización con las suscripciones de BimmerPulse Pro está en revisión en Apple. Llegará muy pronto con una simple actualización. Mientras tanto, descúbrelo todo con el modo demo.",
+        "fr" : "La mise à jour avec les abonnements BimmerPulse Pro est en cours de vérification chez Apple. Elle arrive d'ici peu, par une simple mise à jour. En attendant, découvre tout avec le mode démo."
+      },
+      "titre" : {
+        "de" : "Kleine Verzögerung bei Apple",
+        "en" : "A short delay on Apple's side",
+        "es" : "Un pequeño retraso por parte de Apple",
+        "fr" : "Petit retard côté Apple"
+      }
+    }
+  ],
   "quoiDeNeuf" : [
     {
       "build" : 20,

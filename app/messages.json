@@ -1,72 +1,113 @@
 {
-  "coupees" : [],
-  "messages" : [],
-  "quoiDeNeuf" : [
+  "coupees": [],
+  "messages": [
     {
-      "build" : 20,
-      "elements" : [
+      "id": "bilan-frm-bdc-2026-12",
+      "sorte": "important",
+      "pour": {
+        "canal": "tous",
+        "familles": [
+          "frm",
+          "bdc"
+        ]
+      },
+      "debut": "2026-12-06",
+      "fin": "2027-01-31",
+      "etiquette": {
+        "fr": "Ta BMW",
+        "en": "Your BMW",
+        "es": "Tu BMW",
+        "de": "Dein BMW"
+      },
+      "titre": {
+        "fr": "Aide-nous à rendre ta BMW 100 % compatible",
+        "en": "Help us make your BMW 100% compatible",
+        "es": "Ayúdanos a hacer tu BMW 100 % compatible",
+        "de": "Hilf uns, deinen BMW zu 100 % kompatibel zu machen"
+      },
+      "texte": {
+        "fr": "Ton modèle n'a pas encore été essayé par BimmerPulse. Contact mis et connecté, va dans Ma voiture › Diagnostic › Bilan de la voiture, puis envoie le rapport : il nous dit exactement ce qui marche sur ta BMW.",
+        "en": "Your model hasn't been tried by BimmerPulse yet. With the ignition on and connected, go to My car › Diagnostics › Car check-up, then send the report: it tells us exactly what works on your BMW.",
+        "es": "Tu modelo aún no ha sido probado por BimmerPulse. Con el contacto puesto y conectado, ve a Mi coche › Diagnóstico › Revisión del coche y envía el informe: nos dice exactamente qué funciona en tu BMW.",
+        "de": "Dein Modell wurde von BimmerPulse noch nicht getestet. Mit eingeschalteter Zündung und verbunden: Mein Auto › Diagnose › Fahrzeug-Check, dann den Bericht senden. Er zeigt uns genau, was an deinem BMW funktioniert."
+      },
+      "bouton": {
+        "ouvre": "diagnostic",
+        "titre": {
+          "fr": "Faire le bilan",
+          "en": "Do the check-up",
+          "es": "Hacer la revisión",
+          "de": "Check machen"
+        }
+      }
+    }
+  ],
+  "quoiDeNeuf": [
+    {
+      "build": 20,
+      "elements": [
         {
-          "icone" : "moon.stars.fill",
-          "texte" : {
-            "de" : "Sterne und Horizont auf dem Startbildschirm und unten auf den Seiten, für alle.",
-            "en" : "Stars and the horizon on the home screen and at the bottom of the pages, for everyone.",
-            "es" : "Las estrellas y el horizonte en el inicio y al pie de las páginas, para todos.",
-            "fr" : "Les étoiles et l'horizon sur l'accueil et en bas des pages, pour tous."
+          "icone": "moon.stars.fill",
+          "texte": {
+            "de": "Sterne und Horizont auf dem Startbildschirm und unten auf den Seiten, für alle.",
+            "en": "Stars and the horizon on the home screen and at the bottom of the pages, for everyone.",
+            "es": "Las estrellas y el horizonte en el inicio y al pie de las páginas, para todos.",
+            "fr": "Les étoiles et l'horizon sur l'accueil et en bas des pages, pour tous."
           },
-          "titre" : {
-            "de" : "Die blaue Nacht",
-            "en" : "The blue night",
-            "es" : "La noche azul",
-            "fr" : "La nuit bleue"
+          "titre": {
+            "de": "Die blaue Nacht",
+            "en": "The blue night",
+            "es": "La noche azul",
+            "fr": "La nuit bleue"
           }
         },
         {
-          "icone" : "sun.horizon.fill",
-          "texte" : {
-            "de" : "19. bis 30. November: Sonnenuntergang, die Stadt, ein Neon-Halo und 4 Shows (mit Pro).",
-            "en" : "November 19 to 30: the sunset, the city, a neon Halo and 4 shows (with Pro).",
-            "es" : "Del 19 al 30 de noviembre: la puesta de sol, la ciudad, el Halo de neón y 4 shows (con Pro).",
-            "fr" : "Du 19 au 30 novembre : le coucher de soleil, la ville, le Halo en néon et 4 shows (avec Pro)."
+          "icone": "sun.horizon.fill",
+          "texte": {
+            "de": "19. bis 30. November: Sonnenuntergang, die Stadt, ein Neon-Halo und 4 Shows (mit Pro).",
+            "en": "November 19 to 30: the sunset, the city, a neon Halo and 4 shows (with Pro).",
+            "es": "Del 19 al 30 de noviembre: la puesta de sol, la ciudad, el Halo de neón y 4 shows (con Pro).",
+            "fr": "Du 19 au 30 novembre : le coucher de soleil, la ville, le Halo en néon et 4 shows (avec Pro)."
           },
-          "titre" : {
-            "de" : "Sunset City",
-            "en" : "Sunset City",
-            "es" : "Sunset City",
-            "fr" : "Sunset City"
+          "titre": {
+            "de": "Sunset City",
+            "en": "Sunset City",
+            "es": "Sunset City",
+            "fr": "Sunset City"
           }
         },
         {
-          "icone" : "snowflake",
-          "texte" : {
-            "de" : "1. bis 25. Dezember: Mond, Schlitten, Adventsgirlande und 4 Shows (mit Pro). Schon jetzt unter Einstellungen › Design.",
-            "en" : "December 1 to 25: the moon, the sleigh, the Advent garland and 4 shows (with Pro). See it now in Settings › Theme.",
-            "es" : "Del 1 al 25 de diciembre: la luna, el trineo, la guirnalda de Adviento y 4 shows (con Pro). Ya en Ajustes › Tema.",
-            "fr" : "Du 1er au 25 décembre : la lune, le traîneau, la guirlande de l'Avent et 4 shows (avec Pro). À voir dès maintenant dans Réglages › Thème."
+          "icone": "snowflake",
+          "texte": {
+            "de": "1. bis 25. Dezember: Mond, Schlitten, Adventsgirlande und 4 Shows (mit Pro). Schon jetzt unter Einstellungen › Design.",
+            "en": "December 1 to 25: the moon, the sleigh, the Advent garland and 4 shows (with Pro). See it now in Settings › Theme.",
+            "es": "Del 1 al 25 de diciembre: la luna, el trineo, la guirnalda de Adviento y 4 shows (con Pro). Ya en Ajustes › Tema.",
+            "fr": "Du 1er au 25 décembre : la lune, le traîneau, la guirlande de l'Avent et 4 shows (avec Pro). À voir dès maintenant dans Réglages › Thème."
           },
-          "titre" : {
-            "de" : "Weihnachten neu",
-            "en" : "Christmas redone",
-            "es" : "Navidad renovada",
-            "fr" : "Noël refait"
+          "titre": {
+            "de": "Weihnachten neu",
+            "en": "Christmas redone",
+            "es": "Navidad renovada",
+            "fr": "Noël refait"
           }
         }
       ]
     }
   ],
-  "tests" : {
-    "ouverts" : false,
-    "texte" : {
-      "de" : "Danke, dass du BimmerPulse getestet hast! Die App ist jetzt im App Store. Installiere sie, ohne diese hier zu löschen: Sie ersetzt sie. Du hast 7 Tage gratis zum Testen.",
-      "en" : "Thanks for testing BimmerPulse! The app is now on the App Store. Install it without deleting this one: it replaces it. You get a 7-day free trial.",
-      "es" : "¡Gracias por probar BimmerPulse! La app ya está en el App Store. Instálala sin borrar esta: la sustituye. Tienes 7 días de prueba gratis.",
-      "fr" : "Merci d'avoir testé BimmerPulse ! L'app est maintenant sur l'App Store. Installe-la sans supprimer celle-ci : elle la remplace. Tu as 7 jours d'essai gratuit."
+  "tests": {
+    "ouverts": false,
+    "texte": {
+      "de": "Danke, dass du BimmerPulse getestet hast! Die App ist jetzt im App Store. Installiere sie, ohne diese hier zu löschen: Sie ersetzt sie. Du hast 7 Tage gratis zum Testen.",
+      "en": "Thanks for testing BimmerPulse! The app is now on the App Store. Install it without deleting this one: it replaces it. You get a 7-day free trial.",
+      "es": "¡Gracias por probar BimmerPulse! La app ya está en el App Store. Instálala sin borrar esta: la sustituye. Tienes 7 días de prueba gratis.",
+      "fr": "Merci d'avoir testé BimmerPulse ! L'app est maintenant sur l'App Store. Installe-la sans supprimer celle-ci : elle la remplace. Tu as 7 jours d'essai gratuit."
     },
-    "titre" : {
-      "de" : "BimmerPulse ist im App Store",
-      "en" : "BimmerPulse is on the App Store",
-      "es" : "BimmerPulse ya está en el App Store",
-      "fr" : "BimmerPulse est sur l'App Store"
+    "titre": {
+      "de": "BimmerPulse ist im App Store",
+      "en": "BimmerPulse is on the App Store",
+      "es": "BimmerPulse ya está en el App Store",
+      "fr": "BimmerPulse est sur l'App Store"
     }
   },
-  "version" : 1
+  "version": 1
 }

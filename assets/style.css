@@ -755,6 +755,7 @@ main.rp{padding:0 0 30px}
 .rp-row svg.ck{flex:none;color:#30d158}
 .rp-row em{font-style:normal;font-size:12px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:rgba(255,255,255,.42);white-space:nowrap}
 .rp-row em.vite{color:#30d158}
+.rp-row em.dessus{display:block;font-size:11px;letter-spacing:1.5px;margin-bottom:4px}
 /* la vérification de l'app (haut de Compatibilité) */
 .rp-verif{padding:30px 34px 28px}
 .rp-verif img{display:block;width:74%;height:auto;margin:6px auto -6px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}

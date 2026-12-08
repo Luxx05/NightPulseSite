@@ -109,5 +109,15 @@
       "fr": "BimmerPulse est sur l'App Store"
     }
   },
-  "version": 1
+  "version": 1,
+  "miseAJour": {
+    "appStore": 24,
+    "texte": {
+      "fr": "Cette version de BimmerPulse est trop ancienne. La nouvelle apporte BimmerPulse Pro, de nouvelles fonctions et des corrections. La mise à jour prend une minute.",
+      "en": "This version of BimmerPulse is too old. The new one brings BimmerPulse Pro, new features and fixes. The update takes a minute.",
+      "es": "Esta versión de BimmerPulse es demasiado antigua. La nueva trae BimmerPulse Pro, nuevas funciones y correcciones. La actualización tarda un minuto.",
+      "de": "Diese Version von BimmerPulse ist zu alt. Die neue bringt BimmerPulse Pro, neue Funktionen und Fehlerbehebungen. Das Update dauert eine Minute."
+    },
+    "lienAppStore": "https://apps.apple.com/app/id6831931721"
+  }
 }

@@ -40,6 +40,43 @@
           "de": "Check machen"
         }
       }
+    },
+    {
+      "id": "merci-rapport-2026-12",
+      "sorte": "nouveaute",
+      "pour": {
+        "canal": "appStore",
+        "buildMin": 24
+      },
+      "debut": "2026-12-09",
+      "fin": "2027-01-09",
+      "etiquette": {
+        "fr": "Merci",
+        "en": "Thank you",
+        "es": "Gracias",
+        "de": "Danke"
+      },
+      "titre": {
+        "fr": "Merci d'utiliser BimmerPulse !",
+        "en": "Thanks for using BimmerPulse!",
+        "es": "¡Gracias por usar BimmerPulse!",
+        "de": "Danke, dass du BimmerPulse nutzt!"
+      },
+      "texte": {
+        "fr": "Merci d'être parmi les premiers. Un feu ne répond pas, ou ta BMW n'est pas encore 100 % prise en charge ? Envoie-nous ton rapport depuis Ma voiture › Diagnostic, contact mis et connecté. Chaque rapport rend l'app compatible avec plus de BMW.",
+        "en": "Thanks for being one of the first. A light doesn't respond, or your BMW isn't 100% supported yet? Send us your report from My car › Diagnostics, with the ignition on and connected. Every report makes the app work with more BMWs.",
+        "es": "Gracias por estar entre los primeros. ¿Una luz no responde o tu BMW aún no es 100 % compatible? Envíanos tu informe desde Mi coche › Diagnóstico, con el contacto puesto y conectado. Cada informe hace la app compatible con más BMW.",
+        "de": "Danke, dass du zu den Ersten gehörst. Reagiert ein Licht nicht oder wird dein BMW noch nicht zu 100 % unterstützt? Schick uns deinen Bericht über Mein Auto › Diagnose, mit eingeschalteter Zündung und verbunden. Jeder Bericht macht die App mit mehr BMWs kompatibel."
+      },
+      "bouton": {
+        "ouvre": "diagnostic",
+        "titre": {
+          "fr": "Envoyer un rapport",
+          "en": "Send a report",
+          "es": "Enviar un informe",
+          "de": "Bericht senden"
+        }
+      }
     }
   ],
   "quoiDeNeuf": [

@@ -2,6 +2,34 @@
   "coupees": [],
   "messages": [
     {
+      "id": "annonce-maj-1-2-2026-12",
+      "sorte": "nouveaute",
+      "pour": {
+        "canal": "appStore",
+        "buildMax": 24
+      },
+      "debut": "2026-12-11",
+      "fin": "2027-01-15",
+      "etiquette": {
+        "fr": "Mise à jour",
+        "en": "Update",
+        "es": "Actualización",
+        "de": "Update"
+      },
+      "titre": {
+        "fr": "BimmerPulse 1.2 arrive bientôt",
+        "en": "BimmerPulse 1.2 is coming soon",
+        "es": "BimmerPulse 1.2 llega pronto",
+        "de": "BimmerPulse 1.2 kommt bald"
+      },
+      "texte": {
+        "fr": "Au programme :\n• Les Pads : un 2e affichage pour piloter tes feux\n• Le choix de la langue de l'app\n• Séries G : une meilleure compatibilité\n• Séries E (2007 et après) : prises en charge, en phase de test\n• De nombreuses corrections et améliorations",
+        "en": "What's coming:\n• Pads: a second view to control your lights\n• A choice of app language\n• G series: better compatibility\n• E series (2007 on): supported, in testing\n• Many fixes and improvements",
+        "es": "Lo que trae:\n• Los Pads: una 2.ª vista para controlar tus luces\n• La elección del idioma de la app\n• Serie G: mejor compatibilidad\n• Serie E (de 2007 en adelante): compatible, en fase de pruebas\n• Numerosas correcciones y mejoras",
+        "de": "Das ist neu:\n• Pads: eine zweite Ansicht, um deine Lichter zu steuern\n• Die Wahl der App-Sprache\n• G-Serie: bessere Kompatibilität\n• E-Reihe (ab 2007): unterstützt, in der Testphase\n• Zahlreiche Korrekturen und Verbesserungen"
+      }
+    },
+    {
       "id": "bilan-frm-bdc-2026-12",
       "sorte": "important",
       "pour": {

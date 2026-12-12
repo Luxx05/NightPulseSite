@@ -4,17 +4,17 @@ const DIM = { indL: ['f:drl-screenRight', 'r:tail-screenLeft'], indR: ['f:drl-sc
 // Thèmes saisonniers, activés automatiquement selon la date (ou ?theme=halloween / noel / aucun pour essayer).
 // drl / tail : feux de jour / feux arrière à la couleur du thème ; interior : habitacle coloré.
 const THEMES = {
-  halloween: { drl: true, tail: true, label: '🎃 Édition Halloween' },
-  noel: { label: '🎄 Édition Noël' },                    // couleurs et décor dessiné (site/_noel.py), feux de leur vraie couleur
-  'octobre-rose': { drl: true, tail: true, interior: true, label: '🎗️ Édition Octobre rose' },
-  paques: { drl: true, tail: true, label: '🐣 Édition Pâques' },
-  'nouvel-an': { drl: true, tail: true, label: '🎆 Édition Nouvel An' },
-  'saint-valentin': { drl: true, label: '💘 Édition Saint-Valentin' },
-  'sunset-city': { label: '🌴 Édition Sunset City' },   // couleurs et décor dessiné, pas d'image sur la voiture
+  halloween: { drl: true, tail: true, label: '🎃 Édition Halloween', en: '🎃 Halloween edition' },
+  noel: { label: '🎄 Édition Noël', en: '🎄 Christmas edition' },                    // couleurs et décor dessiné (site/_noel.py), feux de leur vraie couleur
+  'octobre-rose': { drl: true, tail: true, interior: true, label: '🎗️ Édition Octobre rose', en: '🎗️ Pink October edition' },
+  paques: { drl: true, tail: true, label: '🐣 Édition Pâques', en: '🐣 Easter edition' },
+  'nouvel-an': { drl: true, tail: true, label: '🎆 Édition Nouvel An', en: '🎆 New Year edition' },
+  'saint-valentin': { drl: true, label: '💘 Édition Saint-Valentin', en: "💘 Valentine's Day edition" },
+  'sunset-city': { label: '🌴 Édition Sunset City', en: '🌴 Sunset City edition' },   // couleurs et décor dessiné, pas d'image sur la voiture
 };
 const THEME = Object.hasOwn(THEMES, document.documentElement.dataset.theme || '') ? document.documentElement.dataset.theme : null;   // choisi par theme.js
 if (THEME) {
-  const dir = 'assets/theme/' + THEME + '/', v = '?v=fa77664e';
+  const dir = (document.documentElement.dataset.root || '') + 'assets/theme/' + THEME + '/', v = '?v=fa77664e';   // page anglaise : un dossier plus haut
   // Photos de secours : l'adresse attend dans data-src (téléchargée seulement sans la voiture 3D, voir car360.js).
   const put = (img, url) => { if (img.hasAttribute('data-src')) img.dataset.src = url; else img.src = url; };
   if (true) document.querySelectorAll('.car').forEach((car, i) => {   // décor de saison autour de la voiture
@@ -29,7 +29,7 @@ if (THEME) {
   MAP.gL = ['f:drl-screenRight', 'r:tail-screenLeft']; MAP.gR = ['f:drl-screenLeft', 'r:tail-screenRight'];
   document.querySelectorAll('[data-theme-only]').forEach(b => { b.hidden = b.dataset.themeOnly !== THEME; });
   const hint = document.querySelector('.hint');
-  if (hint) hint.textContent = THEMES[THEME].label;
+  if (hint) hint.textContent = THEMES[THEME][document.documentElement.lang === 'en' ? 'en' : 'label'];
 }
 const lamps = [...document.querySelectorAll('.lamp')];
 const buttons = [...document.querySelectorAll('.pbtn')];

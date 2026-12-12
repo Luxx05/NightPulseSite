@@ -10,6 +10,7 @@
   // theme.js cache les photos dès le départ (classe c360) pour qu'on ne voie pas l'ancienne voiture avant la 360° ;
   // si la 360° ne peut pas s'afficher, on les remontre.
   const root = document.documentElement, V = document.currentScript && document.currentScript.dataset.v;
+  const R = root.dataset.root || '', EN = root.lang === 'en';   // page anglaise (dossier en/) : images un dossier plus haut, mots anglais
   let started = false;
   // Les photos d'origine ne sont téléchargées que si on en a besoin (10/11/2026) : leur adresse attend dans data-src.
   const photos = () => document.querySelectorAll('.stage .car img[data-src]').forEach(i => { i.src = i.dataset.src; i.removeAttribute('data-src'); });
@@ -56,7 +57,7 @@
 
   const get = src => fetch(src, { cache: 'force-cache' }).then(r => { if (!r.ok) throw new Error(src); return r.blob(); });
   const PRE = {};
-  if (V && !want3d) for (const k of ['', '-feux']) { const u = 'assets/car360/' + size + '/a000' + k + '.webp?v=' + V; PRE[u] = get(u); PRE[u].catch(() => {}); }
+  if (V && !want3d) for (const k of ['', '-feux']) { const u = R + 'assets/car360/' + size + '/a000' + k + '.webp?v=' + V; PRE[u] = get(u); PRE[u].catch(() => {}); }
   const bitmap = async src => {
     const b = await (PRE[src] || get(src)); delete PRE[src];
     if (window.createImageBitmap) return createImageBitmap(b);   // décodé en arrière-plan : pas d'à-coup en tournant
@@ -81,7 +82,7 @@
   }
   async function fetchAngle(a) {
     if (frames[a]) return frames[a];
-    const p = 'assets/car360/' + size + '/a' + String(a).padStart(3, '0'), v = '?v=' + M.v;
+    const p = R + 'assets/car360/' + size + '/a' + String(a).padStart(3, '0'), v = '?v=' + M.v;
     const lit = M.tailles[size].feux[a] || {};
     const [off, feux] = await Promise.all([bitmap(p + '.webp' + v), Object.keys(lit).length ? bitmap(p + '-feux.webp' + v) : null]);
     return (frames[a] = { off, feux: feux && await glow(feux), lit });
@@ -161,7 +162,7 @@
 
   // Images 360° : la liste des angles puis la vue avant. Seulement sans 3D (pas de WebGL2, échec, plus de 8 s).
   async function load2d() {
-    M = await (await fetch('assets/car360/manifest.json' + (V ? '?v=' + V : ''), { cache: V ? 'force-cache' : 'no-cache' })).json();
+    M = await (await fetch(R + 'assets/car360/manifest.json' + (V ? '?v=' + V : ''), { cache: V ? 'force-cache' : 'no-cache' })).json();
     step = slow ? 10 : M.pas;
     scale = M.cadre[0] / M.tailles[size].taille[0];   // petites images : mêmes coordonnées que les grandes
     await fetchAngle(0);
@@ -170,10 +171,11 @@
     if (want3d) step = 5;   // même pas que les images (la voiture s'arrête tous les 5° après un élan)
     else await load2d();
     const box = document.createElement('div'); box.className = 'car360';
-    box.setAttribute('role', 'img'); box.setAttribute('aria-label', 'Voiture en 3D, à faire tourner');
+    box.setAttribute('role', 'img'); box.setAttribute('aria-label', EN ? '3D car, drag to turn it' : 'Voiture en 3D, à faire tourner');
     box.append(car);
-    const seg = document.createElement('div'); seg.className = 'seg360'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Vue');
-    seg.innerHTML = '<button type="button" class="on" data-a="0">Avant</button><button type="button" data-a="180">Arrière</button>';
+    const seg = document.createElement('div'); seg.className = 'seg360'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', EN ? 'View' : 'Vue');
+    seg.innerHTML = '<button type="button" class="on" data-a="0">' + (EN ? 'Front' : 'Avant') + '</button><button type="button" data-a="180">'
+      + (EN ? 'Rear' : 'Arrière') + '</button>';
     stage.querySelectorAll('.car').forEach(c => { c.hidden = true; });
     stage.classList.add('is360'); started = true;
     box.append(seg); stage.prepend(box);

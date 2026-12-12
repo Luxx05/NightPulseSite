@@ -1,6 +1,15 @@
 // Logo aux couleurs de la fête du moment (en-tête et pied de page), comme dans l'app.
-(() => { const t = document.documentElement.dataset.theme;
-  if (t && t !== 'aucun') document.querySelectorAll('img[src^="assets/img/icone.png"]').forEach(i => { i.src = 'assets/img/icone-' + t + '.png'; }); })();
+(() => { const t = document.documentElement.dataset.theme, r = document.documentElement.dataset.root || '';   // r : page anglaise
+  if (t && t !== 'aucun') document.querySelectorAll('img[src^="' + r + 'assets/img/icone.png"]').forEach(i => { i.src = r + 'assets/img/icone-' + t + '.png'; }); })();
+// Bouton de langue FR | EN de l'en-tête : le choix est retenu (theme.js n'ouvre plus l'autre langue tout seul), et la page
+// des conditions garde la même partie (#conditions ↔ #terms, #confidentialite ↔ #privacy…).
+document.querySelectorAll('.lg-tg a[lang]').forEach(a => a.addEventListener('click', () => {
+  try { localStorage.setItem('langue', a.lang); } catch (e) {}
+  const A = { conditions: 'terms', confidentialite: 'privacy', 'mentions-legales': 'legal-notice' }, h = location.hash.slice(1);
+  if (!h) return;
+  const to = a.lang === 'en' ? (A[h] || h) : (Object.keys(A).find(k => A[k] === h) || h);
+  a.href = a.href.split('#')[0] + '#' + to;
+}));
 // En-tête : se cache quand on descend, revient dès qu'on remonte (sur téléphone, voir le CSS).
 let last = window.scrollY;
 const header = document.querySelector('header');

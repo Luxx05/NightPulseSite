@@ -7,7 +7,8 @@ const fromHash = () => Object.hasOwn(ANCHOR, location.hash.slice(1)) ? ANCHOR[lo
 const tabs = document.querySelector('.rp-onglets');
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const asked = fromHash();
-let [doc, lang] = asked || ['conditions', 'fr'];
+const EN = document.documentElement.lang === 'en';   // page anglaise (site/_anglais.py) : les textes anglais d'abord
+let [doc, lang] = asked || ['conditions', EN ? 'en' : 'fr'];
 
 function spy() {                                   // l'article qu'on lit s'allume dans le sommaire
   const shown = document.querySelector('.rp-doc.on');
@@ -41,4 +42,4 @@ let waiting = false;
 addEventListener('scroll', () => { if (waiting) return; waiting = true; requestAnimationFrame(() => { waiting = false; spy(); }); }, {passive: true});
 show(false);
 // Une adresse qui demande autre chose que la première vue (« …#confidentialite », « …#privacy », « …#terms ») mène droit au texte.
-if (asked && location.hash !== '#conditions') toTabs(false);
+if (asked && location.hash !== (EN ? '#terms' : '#conditions')) toTabs(false);

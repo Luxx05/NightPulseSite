@@ -5,7 +5,9 @@
   const root = document.documentElement, D = window.__demo;
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, p = document) => p.querySelector(s), $$ = (s, p = document) => [...p.querySelectorAll(s)];
-  const LIGHTS = {"low": ["Croisement", "#0a84ff"], "high": ["Route", "#4da3ff"], "drl": ["Feux de jour", "#ffd60a"], "inside": ["Intérieur", "#bfd9ff"], "indL": ["Clignotant gauche", "#ff9f0a"], "indR": ["Clignotant droit", "#ff9f0a"], "tail": ["Feux arrière", "#ff453a"], "brake": ["Stop", "#ff453a"], "reverse": ["Recul", "#e9e9ee"], "hazard": ["Warning", "#ff9f0a"]};
+  const EN = root.lang === 'en';   // page anglaise (site/_anglais.py) : mêmes feux et mêmes shows, mots anglais
+  const LIGHTS = {"low": ["Croisement", "#0a84ff"], "high": ["Route", "#4da3ff"], "drl": ["Feux de jour", "#ffd60a"], "inside": ["Intérieur", "#bfd9ff"], "indL": ["Clignotant gauche", "#ff9f0a"], "indR": ["Clignotant droit", "#ff9f0a"], "tail": ["Feux arrière", "#ff453a"], "brake": ["Stop", "#ff453a"], "reverse": ["Recul", "#e9e9ee"], "hazard": ["Warning", "#ff9f0a"]}, LIGHTS_EN = {"low": "Low beam", "high": "High beam", "drl": "Daytime lights", "inside": "Interior", "indL": "Left turn signal", "indR": "Right turn signal", "tail": "Tail lights", "brake": "Brake lights", "reverse": "Reverse light", "hazard": "Hazard lights"}, MOTS_EN = {"Quatre temps": "Four on the Floor", "Funk br\u00e9silien": "Brazilian funk"};
+  if (EN) for (const k in LIGHTS_EN) LIGHTS[k][0] = LIGHTS_EN[k];
   let manual = false;   // la personne a tourné la voiture ou touché un feu : le défilement ne la fait plus tourner ici
   root.classList.add('js-rf');
   if (window.__car3dState !== 'ready' && window.__car3dState !== 'loading') root.classList.add('sans3d');
@@ -48,7 +50,9 @@
     const cells = $$('i', part);
     cols = Array.from({ length: n }, (_, i) => cells.filter((c, j) => j % n === i));
     head = -1;
-    if (leg) leg.textContent = (s.nom === s.style ? s.nom : s.nom + ' · ' + s.style) + ' · ' + s.bpm + ' BPM · 2 mesures, une case par demi-temps';
+    const nomS = EN && MOTS_EN[s.nom] || s.nom, styleS = EN && MOTS_EN[s.style] || s.style;
+    if (leg) leg.textContent = (nomS === styleS ? nomS : nomS + ' · ' + styleS) + ' · ' + s.bpm + ' BPM · '
+      + (EN ? '2 bars, one box per half-beat' : '2 mesures, une case par demi-temps');
   }
   const mark = i => { if (head >= 0 && cols[head]) cols[head].forEach(c => c.classList.remove('t')); head = i; if (i >= 0 && cols[i]) cols[i].forEach(c => c.classList.add('t')); };
   const chips = $$('.rf-chip[data-show]');

@@ -1,5 +1,21 @@
 document.documentElement.classList.add('c360');   // voiture 360° : photos cachées d'avance (car360.js les remontre en secours)
 (function () {
+  // Langue (11/12/2026) : quand on arrive sur le site depuis ailleurs, un appareil qui n'est pas en français ouvre la page
+  // anglaise ; le choix fait avec le bouton FR | EN de l'en-tête est retenu (nav.js) et passe avant. D'une page du site à
+  // l'autre, jamais de saut : on reste dans la langue qu'on lit. Les robots des moteurs de recherche ne sont pas déplacés.
+  var d = document.documentElement, en = d.getAttribute('data-en-url'), s = null;
+  if (!en) return;
+  try { s = localStorage.getItem('langue'); } catch (e) {}
+  if (s === 'fr') return;
+  if (s !== 'en') {
+    var ref = document.referrer || '', l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+    if (ref.indexOf(location.origin + '/') === 0) return;
+    if (!l || /^fr(-|_|$)/i.test(l) || /bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(navigator.userAgent || '')) return;
+  }
+  var h = { '#conditions': '#terms', '#confidentialite': '#privacy', '#mentions-legales': '#legal-notice' }[location.hash];
+  location.replace(en + location.search + (h || location.hash));
+})();
+(function () {
   // Toujours en mode sombre, quel que soit le réglage de l'appareil (sa demande, 03/11/2026). Le mode clair reste
   // dans le style (LIGHT_RULES) mais ne s'affiche plus : remettre data-mode selon l'appareil pour le retrouver.
   document.documentElement.setAttribute('data-mode', 'dark');
@@ -24,7 +40,8 @@ document.documentElement.classList.add('c360');   // voiture 360° : photos cach
     var n = new Date();
     if (n.getMonth() === 11 && n.getDate() <= 23) {
       document.documentElement.style.setProperty('--avent', (n.getDate() / 24 * 100).toFixed(3) + '%');
-      document.documentElement.style.setProperty('--noel-salut', '"NOËL DANS ' + (25 - n.getDate()) + ' JOURS"');
+      document.documentElement.style.setProperty('--noel-salut', document.documentElement.lang === 'en'
+        ? '"CHRISTMAS IN ' + (25 - n.getDate()) + ' DAYS"' : '"NOËL DANS ' + (25 - n.getDate()) + ' JOURS"');   // page anglaise : en anglais
     }
   }
 })();

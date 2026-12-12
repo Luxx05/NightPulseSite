@@ -932,3 +932,20 @@ html[data-theme=noel] main:not(.rf)+footer::before{content:"";position:absolute;
  html[data-theme=noel] header::before,html[data-theme=noel] header::after{padding-bottom:7.727%;background-image:url(img/noel-guirlande-tel-off.svg?v=1)}
  html[data-theme=noel] header::after{background-image:url(img/noel-guirlande-tel.svg?v=1)}
 }
+
+/* ---------- bouton de langue FR | EN (site/_anglais.py) ---------- */
+.lg-tg{display:flex;align-items:center;gap:2px;padding:3px;border-radius:20px;background:rgba(255,255,255,.07);
+ box-shadow:0 0 0 1px rgba(255,255,255,.14) inset;flex:none;position:relative;z-index:3}
+.lg-tg a{min-width:40px;height:30px;display:grid;place-items:center;border-radius:16px;font:700 12.5px/1 -apple-system,BlinkMacSystemFont,
+ "SF Pro Text",Inter,system-ui,sans-serif;letter-spacing:.08em;color:#9a9aa0;text-decoration:none;position:relative;
+ transition:color .15s,background-color .15s,transform .12s ease-out}
+.lg-tg a:before{content:"";position:absolute;inset:-7px -2px}
+.lg-tg a.on{background:#fff;color:#000}
+.lg-tg a:not(.on):active{transform:scale(.94)}
+@media (hover:hover){.lg-tg a:not(.on):hover{color:#fff}}
+/* tablettes : pas la place pour le bouton de langue ET « Télécharger l'app » à côté du menu centré ; ce bouton-là se cache
+   (comme sur téléphone), les boutons de téléchargement de la page restent */
+@media (min-width:701px) and (max-width:959px){html[lang=fr] header .cta{display:none}}
+@media (min-width:701px) and (max-width:839px){html[lang=en] header .cta{display:none}}
+html[lang=en][data-theme=sunset-city] .rf-hero .rf-txt>.caps::before{content:"THE CITY LIGHTS UP"}
+html[lang=en][data-theme=noel] .rf-hero .rf-txt>.caps::before{content:var(--noel-salut,"MERRY CHRISTMAS")}

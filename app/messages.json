@@ -1,188 +1,213 @@
 {
-  "coupees": [],
-  "messages": [
+  "coupees" : [
+
+  ],
+  "messages" : [
     {
-      "id": "annonce-maj-1-2-2026-12",
-      "sorte": "nouveaute",
-      "pour": {
-        "canal": "appStore",
-        "buildMax": 24
+      "debut" : "2026-12-11",
+      "etiquette" : {
+        "de" : "Update",
+        "en" : "Update",
+        "es" : "Actualización",
+        "fr" : "Mise à jour"
       },
-      "debut": "2026-12-11",
-      "fin": "2027-01-15",
-      "etiquette": {
-        "fr": "Mise à jour",
-        "en": "Update",
-        "es": "Actualización",
-        "de": "Update"
+      "fin" : "2027-01-15",
+      "id" : "annonce-maj-1-2-2026-12",
+      "pour" : {
+        "buildMax" : 24,
+        "canal" : "appStore"
       },
-      "titre": {
-        "fr": "BimmerPulse 1.2 arrive bientôt",
-        "en": "BimmerPulse 1.2 is coming soon",
-        "es": "BimmerPulse 1.2 llega pronto",
-        "de": "BimmerPulse 1.2 kommt bald"
+      "sorte" : "nouveaute",
+      "texte" : {
+        "de" : "Das ist neu:\n• Pads: eine zweite Ansicht, um deine Lichter zu steuern\n• Die Wahl der App-Sprache\n• G-Serie: bessere Kompatibilität\n• E-Reihe (ab 2007): unterstützt, in der Testphase\n• Zahlreiche Korrekturen und Verbesserungen",
+        "en" : "What's coming:\n• Pads: a second view to control your lights\n• A choice of app language\n• G series: better compatibility\n• E series (2007 on): supported, in testing\n• Many fixes and improvements",
+        "es" : "Lo que trae:\n• Los Pads: una 2.ª vista para controlar tus luces\n• La elección del idioma de la app\n• Serie G: mejor compatibilidad\n• Serie E (de 2007 en adelante): compatible, en fase de pruebas\n• Numerosas correcciones y mejoras",
+        "fr" : "Au programme :\n• Les Pads : un 2e affichage pour piloter tes feux\n• Le choix de la langue de l'app\n• Séries G : une meilleure compatibilité\n• Séries E (2007 et après) : prises en charge, en phase de test\n• De nombreuses corrections et améliorations"
       },
-      "texte": {
-        "fr": "Au programme :\n• Les Pads : un 2e affichage pour piloter tes feux\n• Le choix de la langue de l'app\n• Séries G : une meilleure compatibilité\n• Séries E (2007 et après) : prises en charge, en phase de test\n• De nombreuses corrections et améliorations",
-        "en": "What's coming:\n• Pads: a second view to control your lights\n• A choice of app language\n• G series: better compatibility\n• E series (2007 on): supported, in testing\n• Many fixes and improvements",
-        "es": "Lo que trae:\n• Los Pads: una 2.ª vista para controlar tus luces\n• La elección del idioma de la app\n• Serie G: mejor compatibilidad\n• Serie E (de 2007 en adelante): compatible, en fase de pruebas\n• Numerosas correcciones y mejoras",
-        "de": "Das ist neu:\n• Pads: eine zweite Ansicht, um deine Lichter zu steuern\n• Die Wahl der App-Sprache\n• G-Serie: bessere Kompatibilität\n• E-Reihe (ab 2007): unterstützt, in der Testphase\n• Zahlreiche Korrekturen und Verbesserungen"
+      "titre" : {
+        "de" : "BimmerPulse 1.2 kommt bald",
+        "en" : "BimmerPulse 1.2 is coming soon",
+        "es" : "BimmerPulse 1.2 llega pronto",
+        "fr" : "BimmerPulse 1.2 arrive bientôt"
       }
     },
     {
-      "id": "bilan-frm-bdc-2026-12",
-      "sorte": "important",
-      "pour": {
-        "canal": "tous",
-        "familles": [
+      "bouton" : {
+        "ouvre" : "diagnostic",
+        "titre" : {
+          "de" : "Check machen",
+          "en" : "Do the check-up",
+          "es" : "Hacer la revisión",
+          "fr" : "Faire le bilan"
+        }
+      },
+      "debut" : "2026-12-06",
+      "etiquette" : {
+        "de" : "Dein BMW",
+        "en" : "Your BMW",
+        "es" : "Tu BMW",
+        "fr" : "Ta BMW"
+      },
+      "fin" : "2027-01-31",
+      "id" : "bilan-frm-bdc-2026-12",
+      "pour" : {
+        "canal" : "tous",
+        "familles" : [
           "frm",
           "bdc"
         ]
       },
-      "debut": "2026-12-06",
-      "fin": "2027-01-31",
-      "etiquette": {
-        "fr": "Ta BMW",
-        "en": "Your BMW",
-        "es": "Tu BMW",
-        "de": "Dein BMW"
+      "sorte" : "important",
+      "texte" : {
+        "de" : "Dein Modell wurde von BimmerPulse noch nicht getestet. Mit eingeschalteter Zündung und verbunden: Mein Auto › Diagnose › Fahrzeug-Check, dann den Bericht senden. Er zeigt uns genau, was an deinem BMW funktioniert.",
+        "en" : "Your model hasn't been tried by BimmerPulse yet. With the ignition on and connected, go to My car › Diagnostics › Car check-up, then send the report: it tells us exactly what works on your BMW.",
+        "es" : "Tu modelo aún no ha sido probado por BimmerPulse. Con el contacto puesto y conectado, ve a Mi coche › Diagnóstico › Revisión del coche y envía el informe: nos dice exactamente qué funciona en tu BMW.",
+        "fr" : "Ton modèle n'a pas encore été essayé par BimmerPulse. Contact mis et connecté, va dans Ma voiture › Diagnostic › Bilan de la voiture, puis envoie le rapport : il nous dit exactement ce qui marche sur ta BMW."
       },
-      "titre": {
-        "fr": "Aide-nous à rendre ta BMW 100 % compatible",
-        "en": "Help us make your BMW 100% compatible",
-        "es": "Ayúdanos a hacer tu BMW 100 % compatible",
-        "de": "Hilf uns, deinen BMW zu 100 % kompatibel zu machen"
-      },
-      "texte": {
-        "fr": "Ton modèle n'a pas encore été essayé par BimmerPulse. Contact mis et connecté, va dans Ma voiture › Diagnostic › Bilan de la voiture, puis envoie le rapport : il nous dit exactement ce qui marche sur ta BMW.",
-        "en": "Your model hasn't been tried by BimmerPulse yet. With the ignition on and connected, go to My car › Diagnostics › Car check-up, then send the report: it tells us exactly what works on your BMW.",
-        "es": "Tu modelo aún no ha sido probado por BimmerPulse. Con el contacto puesto y conectado, ve a Mi coche › Diagnóstico › Revisión del coche y envía el informe: nos dice exactamente qué funciona en tu BMW.",
-        "de": "Dein Modell wurde von BimmerPulse noch nicht getestet. Mit eingeschalteter Zündung und verbunden: Mein Auto › Diagnose › Fahrzeug-Check, dann den Bericht senden. Er zeigt uns genau, was an deinem BMW funktioniert."
-      },
-      "bouton": {
-        "ouvre": "diagnostic",
-        "titre": {
-          "fr": "Faire le bilan",
-          "en": "Do the check-up",
-          "es": "Hacer la revisión",
-          "de": "Check machen"
-        }
+      "titre" : {
+        "de" : "Hilf uns, deinen BMW zu 100 % kompatibel zu machen",
+        "en" : "Help us make your BMW 100% compatible",
+        "es" : "Ayúdanos a hacer tu BMW 100 % compatible",
+        "fr" : "Aide-nous à rendre ta BMW 100 % compatible"
       }
     },
     {
-      "id": "merci-rapport-2026-12",
-      "sorte": "nouveaute",
-      "pour": {
-        "canal": "appStore",
-        "buildMin": 24
-      },
-      "debut": "2026-12-09",
-      "fin": "2027-01-09",
-      "etiquette": {
-        "fr": "Merci",
-        "en": "Thank you",
-        "es": "Gracias",
-        "de": "Danke"
-      },
-      "titre": {
-        "fr": "Merci d'utiliser BimmerPulse !",
-        "en": "Thanks for using BimmerPulse!",
-        "es": "¡Gracias por usar BimmerPulse!",
-        "de": "Danke, dass du BimmerPulse nutzt!"
-      },
-      "texte": {
-        "fr": "Merci d'être parmi les premiers. Un feu ne répond pas, ou ta BMW n'est pas encore 100 % prise en charge ? Envoie-nous ton rapport depuis Ma voiture › Diagnostic, contact mis et connecté. Chaque rapport rend l'app compatible avec plus de BMW.",
-        "en": "Thanks for being one of the first. A light doesn't respond, or your BMW isn't 100% supported yet? Send us your report from My car › Diagnostics, with the ignition on and connected. Every report makes the app work with more BMWs.",
-        "es": "Gracias por estar entre los primeros. ¿Una luz no responde o tu BMW aún no es 100 % compatible? Envíanos tu informe desde Mi coche › Diagnóstico, con el contacto puesto y conectado. Cada informe hace la app compatible con más BMW.",
-        "de": "Danke, dass du zu den Ersten gehörst. Reagiert ein Licht nicht oder wird dein BMW noch nicht zu 100 % unterstützt? Schick uns deinen Bericht über Mein Auto › Diagnose, mit eingeschalteter Zündung und verbunden. Jeder Bericht macht die App mit mehr BMWs kompatibel."
-      },
-      "bouton": {
-        "ouvre": "diagnostic",
-        "titre": {
-          "fr": "Envoyer un rapport",
-          "en": "Send a report",
-          "es": "Enviar un informe",
-          "de": "Bericht senden"
+      "bouton" : {
+        "ouvre" : "diagnostic",
+        "titre" : {
+          "de" : "Bericht senden",
+          "en" : "Send a report",
+          "es" : "Enviar un informe",
+          "fr" : "Envoyer un rapport"
         }
+      },
+      "debut" : "2026-12-09",
+      "etiquette" : {
+        "de" : "Danke",
+        "en" : "Thank you",
+        "es" : "Gracias",
+        "fr" : "Merci"
+      },
+      "fin" : "2027-01-09",
+      "id" : "merci-rapport-2026-12",
+      "pour" : {
+        "buildMin" : 24,
+        "canal" : "appStore"
+      },
+      "sorte" : "nouveaute",
+      "texte" : {
+        "de" : "Danke, dass du zu den Ersten gehörst. Reagiert ein Licht nicht oder wird dein BMW noch nicht zu 100 % unterstützt? Schick uns deinen Bericht über Mein Auto › Diagnose, mit eingeschalteter Zündung und verbunden. Jeder Bericht macht die App mit mehr BMWs kompatibel.",
+        "en" : "Thanks for being one of the first. A light doesn't respond, or your BMW isn't 100% supported yet? Send us your report from My car › Diagnostics, with the ignition on and connected. Every report makes the app work with more BMWs.",
+        "es" : "Gracias por estar entre los primeros. ¿Una luz no responde o tu BMW aún no es 100 % compatible? Envíanos tu informe desde Mi coche › Diagnóstico, con el contacto puesto y conectado. Cada informe hace la app compatible con más BMW.",
+        "fr" : "Merci d'être parmi les premiers. Un feu ne répond pas, ou ta BMW n'est pas encore 100 % prise en charge ? Envoie-nous ton rapport depuis Ma voiture › Diagnostic, contact mis et connecté. Chaque rapport rend l'app compatible avec plus de BMW."
+      },
+      "titre" : {
+        "de" : "Danke, dass du BimmerPulse nutzt!",
+        "en" : "Thanks for using BimmerPulse!",
+        "es" : "¡Gracias por usar BimmerPulse!",
+        "fr" : "Merci d'utiliser BimmerPulse !"
       }
     }
   ],
-  "quoiDeNeuf": [
+  "miseAJour" : {
+    "appStore" : 24,
+    "lienAppStore" : "https://apps.apple.com/app/id6831931721",
+    "texte" : {
+      "de" : "Diese Version von BimmerPulse ist zu alt. Die neue bringt BimmerPulse Pro, neue Funktionen und Fehlerbehebungen. Das Update dauert eine Minute.",
+      "en" : "This version of BimmerPulse is too old. The new one brings BimmerPulse Pro, new features and fixes. The update takes a minute.",
+      "es" : "Esta versión de BimmerPulse es demasiado antigua. La nueva trae BimmerPulse Pro, nuevas funciones y correcciones. La actualización tarda un minuto.",
+      "fr" : "Cette version de BimmerPulse est trop ancienne. La nouvelle apporte BimmerPulse Pro, de nouvelles fonctions et des corrections. La mise à jour prend une minute."
+    }
+  },
+  "proOffert" : {
+    "brouillon" : true,
+    "debut" : "2026-12-14T16:52:27Z",
+    "fin" : "2026-12-14T17:52:27Z",
+    "id" : "pro-offert-2026-12-14-175227",
+    "pour" : {
+      "essaiFait" : true,
+      "jamaisEssaye" : true
+    },
+    "signature" : "xs0G3hWS0cci6UXz5M8oojbq0WiTNN63JaPgaiScxQy5+5xGFFgQFyAXNvvudK8//i/BfGHcRSskmGXSJTjUAA==",
+    "texte" : {
+      "de" : "Eine Stunde lang ist alles geöffnet: deine Feuer, die Shows, der Show Libre, die Uhrzeit und deine Batterie.",
+      "en" : "For 1 hour, everything is open: your lights, the shows, the Show Libre, the timer and your battery.",
+      "es" : "Durante 1 hora, todo está abierto: tus fuegos artificiales, los espectáculos, el Show Libre, el cronómetro y tu batería.",
+      "fr" : "Pendant 1 heure, tout est ouvert : tes feux, les shows, le Show Libre, le chrono et ta batterie."
+    },
+    "titre" : {
+      "de" : "BimmerPulse Pro ist allen kostenlos",
+      "en" : "BimmerPulse Pro is free for everyone",
+      "es" : "BimmerPulse Pro es gratuito para todos",
+      "fr" : "BimmerPulse Pro est offert à tous"
+    }
+  },
+  "quoiDeNeuf" : [
     {
-      "build": 20,
-      "elements": [
+      "build" : 20,
+      "elements" : [
         {
-          "icone": "moon.stars.fill",
-          "texte": {
-            "de": "Sterne und Horizont auf dem Startbildschirm und unten auf den Seiten, für alle.",
-            "en": "Stars and the horizon on the home screen and at the bottom of the pages, for everyone.",
-            "es": "Las estrellas y el horizonte en el inicio y al pie de las páginas, para todos.",
-            "fr": "Les étoiles et l'horizon sur l'accueil et en bas des pages, pour tous."
+          "icone" : "moon.stars.fill",
+          "texte" : {
+            "de" : "Sterne und Horizont auf dem Startbildschirm und unten auf den Seiten, für alle.",
+            "en" : "Stars and the horizon on the home screen and at the bottom of the pages, for everyone.",
+            "es" : "Las estrellas y el horizonte en el inicio y al pie de las páginas, para todos.",
+            "fr" : "Les étoiles et l'horizon sur l'accueil et en bas des pages, pour tous."
           },
-          "titre": {
-            "de": "Die blaue Nacht",
-            "en": "The blue night",
-            "es": "La noche azul",
-            "fr": "La nuit bleue"
+          "titre" : {
+            "de" : "Die blaue Nacht",
+            "en" : "The blue night",
+            "es" : "La noche azul",
+            "fr" : "La nuit bleue"
           }
         },
         {
-          "icone": "sun.horizon.fill",
-          "texte": {
-            "de": "19. bis 30. November: Sonnenuntergang, die Stadt, ein Neon-Halo und 4 Shows (mit Pro).",
-            "en": "November 19 to 30: the sunset, the city, a neon Halo and 4 shows (with Pro).",
-            "es": "Del 19 al 30 de noviembre: la puesta de sol, la ciudad, el Halo de neón y 4 shows (con Pro).",
-            "fr": "Du 19 au 30 novembre : le coucher de soleil, la ville, le Halo en néon et 4 shows (avec Pro)."
+          "icone" : "sun.horizon.fill",
+          "texte" : {
+            "de" : "19. bis 30. November: Sonnenuntergang, die Stadt, ein Neon-Halo und 4 Shows (mit Pro).",
+            "en" : "November 19 to 30: the sunset, the city, a neon Halo and 4 shows (with Pro).",
+            "es" : "Del 19 al 30 de noviembre: la puesta de sol, la ciudad, el Halo de neón y 4 shows (con Pro).",
+            "fr" : "Du 19 au 30 novembre : le coucher de soleil, la ville, le Halo en néon et 4 shows (avec Pro)."
           },
-          "titre": {
-            "de": "Sunset City",
-            "en": "Sunset City",
-            "es": "Sunset City",
-            "fr": "Sunset City"
+          "titre" : {
+            "de" : "Sunset City",
+            "en" : "Sunset City",
+            "es" : "Sunset City",
+            "fr" : "Sunset City"
           }
         },
         {
-          "icone": "snowflake",
-          "texte": {
-            "de": "1. bis 25. Dezember: Mond, Schlitten, Adventsgirlande und 4 Shows (mit Pro). Schon jetzt unter Einstellungen › Design.",
-            "en": "December 1 to 25: the moon, the sleigh, the Advent garland and 4 shows (with Pro). See it now in Settings › Theme.",
-            "es": "Del 1 al 25 de diciembre: la luna, el trineo, la guirnalda de Adviento y 4 shows (con Pro). Ya en Ajustes › Tema.",
-            "fr": "Du 1er au 25 décembre : la lune, le traîneau, la guirlande de l'Avent et 4 shows (avec Pro). À voir dès maintenant dans Réglages › Thème."
+          "icone" : "snowflake",
+          "texte" : {
+            "de" : "1. bis 25. Dezember: Mond, Schlitten, Adventsgirlande und 4 Shows (mit Pro). Schon jetzt unter Einstellungen › Design.",
+            "en" : "December 1 to 25: the moon, the sleigh, the Advent garland and 4 shows (with Pro). See it now in Settings › Theme.",
+            "es" : "Del 1 al 25 de diciembre: la luna, el trineo, la guirnalda de Adviento y 4 shows (con Pro). Ya en Ajustes › Tema.",
+            "fr" : "Du 1er au 25 décembre : la lune, le traîneau, la guirlande de l'Avent et 4 shows (avec Pro). À voir dès maintenant dans Réglages › Thème."
           },
-          "titre": {
-            "de": "Weihnachten neu",
-            "en": "Christmas redone",
-            "es": "Navidad renovada",
-            "fr": "Noël refait"
+          "titre" : {
+            "de" : "Weihnachten neu",
+            "en" : "Christmas redone",
+            "es" : "Navidad renovada",
+            "fr" : "Noël refait"
           }
         }
       ]
     }
   ],
-  "tests": {
-    "ouverts": true,
-    "texte": {
-      "de": "Danke, dass du BimmerPulse getestet hast! Die App ist jetzt im App Store. Installiere sie, ohne diese hier zu löschen: Sie ersetzt sie. Du hast 7 Tage gratis zum Testen.",
-      "en": "Thanks for testing BimmerPulse! The app is now on the App Store. Install it without deleting this one: it replaces it. You get a 7-day free trial.",
-      "es": "¡Gracias por probar BimmerPulse! La app ya está en el App Store. Instálala sin borrar esta: la sustituye. Tienes 7 días de prueba gratis.",
-      "fr": "Merci d'avoir testé BimmerPulse ! L'app est maintenant sur l'App Store. Installe-la sans supprimer celle-ci : elle la remplace. Tu as 7 jours d'essai gratuit."
+  "tests" : {
+    "ouverts" : true,
+    "texte" : {
+      "de" : "Danke, dass du BimmerPulse getestet hast! Die App ist jetzt im App Store. Installiere sie, ohne diese hier zu löschen: Sie ersetzt sie. Du hast 7 Tage gratis zum Testen.",
+      "en" : "Thanks for testing BimmerPulse! The app is now on the App Store. Install it without deleting this one: it replaces it. You get a 7-day free trial.",
+      "es" : "¡Gracias por probar BimmerPulse! La app ya está en el App Store. Instálala sin borrar esta: la sustituye. Tienes 7 días de prueba gratis.",
+      "fr" : "Merci d'avoir testé BimmerPulse ! L'app est maintenant sur l'App Store. Installe-la sans supprimer celle-ci : elle la remplace. Tu as 7 jours d'essai gratuit."
     },
-    "titre": {
-      "de": "BimmerPulse ist im App Store",
-      "en": "BimmerPulse is on the App Store",
-      "es": "BimmerPulse ya está en el App Store",
-      "fr": "BimmerPulse est sur l'App Store"
+    "titre" : {
+      "de" : "BimmerPulse ist im App Store",
+      "en" : "BimmerPulse is on the App Store",
+      "es" : "BimmerPulse ya está en el App Store",
+      "fr" : "BimmerPulse est sur l'App Store"
     }
   },
-  "version": 1,
-  "miseAJour": {
-    "appStore": 24,
-    "texte": {
-      "fr": "Cette version de BimmerPulse est trop ancienne. La nouvelle apporte BimmerPulse Pro, de nouvelles fonctions et des corrections. La mise à jour prend une minute.",
-      "en": "This version of BimmerPulse is too old. The new one brings BimmerPulse Pro, new features and fixes. The update takes a minute.",
-      "es": "Esta versión de BimmerPulse es demasiado antigua. La nueva trae BimmerPulse Pro, nuevas funciones y correcciones. La actualización tarda un minuto.",
-      "de": "Diese Version von BimmerPulse ist zu alt. Die neue bringt BimmerPulse Pro, neue Funktionen und Fehlerbehebungen. Das Update dauert eine Minute."
-    },
-    "lienAppStore": "https://apps.apple.com/app/id6831931721"
-  }
+  "version" : 1
 }

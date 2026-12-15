@@ -288,6 +288,41 @@
           }
         }
       ]
+    },
+    {
+      "build" : 27,
+      "elements" : [
+        {
+          "icone" : "car.side.fill",
+          "texte" : {
+            "de" : "Unter Mein Auto: Öffne und schließe deine Fenster, solange du den Finger hältst, wie mit deinem Schlüssel, und klappe deine Spiegel an.",
+            "en" : "In My car: open and close your windows while holding your finger down, like with your key, and fold your mirrors.",
+            "es" : "En Mi coche: abre y cierra tus ventanillas manteniendo el dedo pulsado, como con tu llave, y pliega tus retrovisores.",
+            "fr" : "Dans Ma voiture : ouvre et ferme tes vitres doigt posé, comme avec ta clé, et rabats tes rétros."
+          },
+          "titre" : {
+            "de" : "Fenster und Spiegel",
+            "en" : "Windows and mirrors",
+            "es" : "Ventanillas y retrovisores",
+            "fr" : "Vitres et rétros"
+          }
+        },
+        {
+          "icone" : "checkmark.shield.fill",
+          "texte" : {
+            "de" : "1er bis 4er, M2, M3, M4. Im Test: X1, X2, X5, X6, 2er Active / Gran Tourer und MINI. Die App prüft zuerst dein Auto, ohne etwas zu bewegen.",
+            "en" : "1 to 4 Series, M2, M3, M4. In testing: X1, X2, X5, X6, 2 Series Active / Gran Tourer and MINI. The app checks your car first, without moving anything.",
+            "es" : "Serie 1 a 4, M2, M3, M4. En pruebas: X1, X2, X5, X6, Serie 2 Active / Gran Tourer y MINI. La app comprueba primero tu coche, sin mover nada.",
+            "fr" : "Série 1 à 4, M2, M3, M4. En test : X1, X2, X5, X6, Série 2 Active / Gran Tourer et MINI. L'app vérifie d'abord ta voiture, sans rien bouger."
+          },
+          "titre" : {
+            "de" : "Bei welchen BMW",
+            "en" : "Which BMWs",
+            "es" : "En qué BMW",
+            "fr" : "Sur quelles BMW"
+          }
+        }
+      ]
     }
   ],
   "tests" : {

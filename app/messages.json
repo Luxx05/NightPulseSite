@@ -21,6 +21,43 @@
         "fr" : "Mise à jour"
       },
       "fin" : "2027-01-15",
+      "id" : "maj-1-3-disponible-2026-12",
+      "pour" : {
+        "buildMax" : 26,
+        "canal" : "appStore"
+      },
+      "sorte" : "nouveaute",
+      "texte" : {
+        "de" : "Das ist neu:\n• Fenster und Spiegel: Öffne und schließe deine Fenster und klappe deine Spiegel an, wie mit deinem Schlüssel\n• Bei BMW 1er bis 4er, M2, M3, M4 (X1, X2, X5, X6 und MINI im Test)\n• Zahlreiche Korrekturen und Verbesserungen",
+        "en" : "What it brings:\n• Windows and mirrors: open and close your windows, fold your mirrors, like with your key\n• On BMW 1 to 4 Series, M2, M3, M4 (X1, X2, X5, X6 and MINI in testing)\n• Many fixes and improvements",
+        "es" : "Lo que trae:\n• Ventanillas y retrovisores: abre y cierra tus ventanillas, pliega tus retrovisores, como con tu llave\n• En los BMW Serie 1 a 4, M2, M3, M4 (X1, X2, X5, X6 y MINI en pruebas)\n• Numerosas correcciones y mejoras",
+        "fr" : "Ce qu'elle apporte :\n• Vitres et rétros : ouvre et ferme tes vitres, rabats tes rétros, comme avec ta clé\n• Sur les BMW Série 1 à 4, M2, M3, M4 (X1, X2, X5, X6 et MINI en test)\n• De nombreuses corrections et améliorations"
+      },
+      "titre" : {
+        "de" : "BimmerPulse 1.3 ist da",
+        "en" : "BimmerPulse 1.3 is here",
+        "es" : "BimmerPulse 1.3 ya está aquí",
+        "fr" : "BimmerPulse 1.3 est là"
+      }
+    },
+    {
+      "bouton" : {
+        "ouvre" : "mise-a-jour",
+        "titre" : {
+          "de" : "Aktualisieren",
+          "en" : "Update",
+          "es" : "Actualizar",
+          "fr" : "Mettre à jour"
+        }
+      },
+      "debut" : "2026-12-15",
+      "etiquette" : {
+        "de" : "Update",
+        "en" : "Update",
+        "es" : "Actualización",
+        "fr" : "Mise à jour"
+      },
+      "fin" : "2027-01-15",
       "id" : "maj-1-2-disponible-2026-12",
       "pour" : {
         "buildMax" : 24,

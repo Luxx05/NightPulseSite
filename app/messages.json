@@ -119,13 +119,13 @@
     }
   ],
   "miseAJour" : {
-    "appStore" : 24,
+    "appStore" : 26,
     "lienAppStore" : "https://apps.apple.com/app/id6831931721",
     "texte" : {
-      "de" : "Diese Version von BimmerPulse ist zu alt. Die neue bringt BimmerPulse Pro, neue Funktionen und Fehlerbehebungen. Das Update dauert eine Minute.",
-      "en" : "This version of BimmerPulse is too old. The new one brings BimmerPulse Pro, new features and fixes. The update takes a minute.",
-      "es" : "Esta versión de BimmerPulse es demasiado antigua. La nueva trae BimmerPulse Pro, nuevas funciones y correcciones. La actualización tarda un minuto.",
-      "fr" : "Cette version de BimmerPulse est trop ancienne. La nouvelle apporte BimmerPulse Pro, de nouvelles fonctions et des corrections. La mise à jour prend une minute."
+      "de" : "Diese Version ist zu alt und wird nicht mehr unterstützt. Die neueste Version bringt neue Funktionen und Fehlerbehebungen.",
+      "en" : "This version is too old and is no longer supported. The latest version brings new features and fixes.",
+      "es" : "Esta versión es demasiado antigua y ya no es compatible. La última versión trae novedades y correcciones.",
+      "fr" : "Cette version est trop ancienne et n'est plus prise en charge. La dernière version apporte des nouveautés et des corrections."
     }
   },
   "proOffert" : {

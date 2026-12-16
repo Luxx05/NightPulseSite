@@ -323,6 +323,56 @@
           }
         }
       ]
+    },
+    {
+      "build" : 28,
+      "elements" : [
+        {
+          "icone" : "sparkles",
+          "texte" : {
+            "de" : "Aktualisiert und verbessert, 26. Dezember bis 6. Januar (mit Pro). Schon jetzt unter Einstellungen › Design.",
+            "en" : "Updated and improved, December 26 to January 6 (with Pro). See it now in Settings › Theme.",
+            "es" : "Actualizado y mejorado, del 26 de diciembre al 6 de enero (con Pro). Ya en Ajustes › Tema.",
+            "fr" : "Mis à jour et amélioré, du 26 décembre au 6 janvier (avec Pro). À voir dès maintenant dans Réglages › Thème."
+          },
+          "titre" : {
+            "de" : "Neujahrs-Design",
+            "en" : "New Year theme",
+            "es" : "El tema de Año Nuevo",
+            "fr" : "Le thème du Nouvel An"
+          }
+        },
+        {
+          "icone" : "lightbulb.fill",
+          "texte" : {
+            "de" : "Beim 1er bis 4er erkennt BimmerPulse einige Lichter deines Autos (Nebelscheinwerfer, Kennzeichen, Fußraum…) und fügt sie dem Halo und deinen Shows hinzu.",
+            "en" : "On 1 to 4 Series, BimmerPulse detects some of your car's lights (fog lights, license plate, footwells…) and adds them to the Halo and your shows.",
+            "es" : "En los Serie 1 a 4, BimmerPulse detecta algunas luces de tu coche (antiniebla, matrícula, luz de los pies…) y las añade al Halo y a tus shows.",
+            "fr" : "Sur les Série 1 à 4, BimmerPulse détecte certains feux de ta voiture (antibrouillards, plaque, pieds…) et les ajoute au Halo et à tes shows."
+          },
+          "titre" : {
+            "de" : "Automatische Lichterkennung",
+            "en" : "Automatic light detection",
+            "es" : "Detección automática de luces",
+            "fr" : "Détection automatique des feux"
+          }
+        },
+        {
+          "icone" : "car.side.fill",
+          "texte" : {
+            "de" : "Unter Mein Auto: Öffne und schließe deine Fenster, solange du den Finger hältst, wie mit deinem Schlüssel, und klappe deine Spiegel an.",
+            "en" : "In My car: open and close your windows while holding your finger down, like with your key, and fold your mirrors.",
+            "es" : "En Mi coche: abre y cierra tus ventanillas manteniendo el dedo pulsado, como con tu llave, y pliega tus retrovisores.",
+            "fr" : "Dans Ma voiture : ouvre et ferme tes vitres doigt posé, comme avec ta clé, et rabats tes rétros."
+          },
+          "titre" : {
+            "de" : "Fenster und Spiegel",
+            "en" : "Windows and mirrors",
+            "es" : "Ventanillas y retrovisores",
+            "fr" : "Vitres et rétros"
+          }
+        }
+      ]
     }
   ],
   "tests" : {
